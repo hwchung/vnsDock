@@ -1,4 +1,4 @@
-# gxscore
+# vnsDock
 
 vnsDock is new molecular docking program for predicting binding poses of small molecules against receptor pocket. 
 The variable neighborhood search (VNS) strategy perturbs the movable entities (Degree of freedom) of ligands in 
