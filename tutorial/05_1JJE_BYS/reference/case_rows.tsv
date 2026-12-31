@@ -1,0 +1,49 @@
+kind	case	id	actor	measure	value	lo	hi	n	note
+complex	zinc	1JJE_BYS	-	set	astex				rule: a zinc site whose archive holds a pose under 2 A, never ranked first
+complex	zinc	1JJE_BYS	-	rotatable bonds	9				the zinc pattern in one complex: a 0.57 A pose found and a 4.11 A pose reported, with every CPU comparator failing to find one at all
+complex	zinc	1JJE_BYS	-	heavy atoms	25				
+complex	zinc	1JJE_BYS	-	metal	ZN				
+complex	zinc	1JJE_BYS	-	cluster	43				leak flag 1
+complex	zinc	1JJE_BYS	P-VNS	top-1 within 2 A	0.0000			3	
+complex	zinc	1JJE_BYS	P-VNS	top-3 within 2 A	0.0000			3	
+complex	zinc	1JJE_BYS	P-VNS	top-5 within 2 A	0.0000			3	
+complex	zinc	1JJE_BYS	P-VNS	a pose under 2 A in the archive	1.0000			3	
+complex	zinc	1JJE_BYS	P-VNS	RMSD of the chosen pose	4.1111			3	
+complex	zinc	1JJE_BYS	P-VNS	best RMSD in the archive	0.5666			3	
+complex	zinc	1JJE_BYS	P-VNS	the AD4 ranking is within 2 A	0.0000			3	
+complex	zinc	1JJE_BYS	P-VNS	RMSD of the AD4 ranking	7.9662			3	
+complex	zinc	1JJE_BYS	P-VNS	best RMSD of a local minimum	0.4473			3	
+complex	zinc	1JJE_BYS	P-VNS	evaluations to the first minimum under 2 A	229590.3333			3	
+complex	zinc	1JJE_BYS	P-VNS	evaluations used	5136439.3333			3	
+complex	zinc	1JJE_BYS	P-VNS	CPU seconds	1284.1033			3	
+complex	zinc	1JJE_BYS	P-VNS-k0	top-1 within 2 A	0.0000			3	
+complex	zinc	1JJE_BYS	P-VNS-k0	top-3 within 2 A	0.0000			3	
+complex	zinc	1JJE_BYS	P-VNS-k0	top-5 within 2 A	0.0000			3	
+complex	zinc	1JJE_BYS	P-VNS-k0	a pose under 2 A in the archive	1.0000			3	
+complex	zinc	1JJE_BYS	P-VNS-k0	RMSD of the chosen pose	4.2514			3	
+complex	zinc	1JJE_BYS	P-VNS-k0	best RMSD in the archive	0.7381			3	
+complex	zinc	1JJE_BYS	vina	top-1 within 2 A	0.0000			1	
+complex	zinc	1JJE_BYS	vina	top-3 within 2 A	0.0000			1	
+complex	zinc	1JJE_BYS	vina	top-5 within 2 A	0.0000			1	
+complex	zinc	1JJE_BYS	vina	a pose under 2 A in the archive	0.0000			1	
+complex	zinc	1JJE_BYS	vina	best RMSD in the archive	3.0380			1	
+complex	zinc	1JJE_BYS	qvina21	top-1 within 2 A	0.0000			1	
+complex	zinc	1JJE_BYS	qvina21	top-3 within 2 A	0.0000			1	
+complex	zinc	1JJE_BYS	qvina21	top-5 within 2 A	0.0000			1	
+complex	zinc	1JJE_BYS	qvina21	a pose under 2 A in the archive	0.0000			1	
+complex	zinc	1JJE_BYS	qvina21	best RMSD in the archive	2.7780			1	
+complex	zinc	1JJE_BYS	psovina	top-1 within 2 A	0.0000			3	
+complex	zinc	1JJE_BYS	psovina	top-3 within 2 A	0.0000			3	
+complex	zinc	1JJE_BYS	psovina	top-5 within 2 A	0.0000			3	
+complex	zinc	1JJE_BYS	psovina	a pose under 2 A in the archive	0.0000			3	
+complex	zinc	1JJE_BYS	psovina	best RMSD in the archive	3.0490			3	
+complex	zinc	1JJE_BYS	autodock4	top-1 within 2 A	0.0000			1	
+complex	zinc	1JJE_BYS	autodock4	top-3 within 2 A	0.0000			1	
+complex	zinc	1JJE_BYS	autodock4	top-5 within 2 A	0.0000			1	
+complex	zinc	1JJE_BYS	autodock4	a pose under 2 A in the archive	0.0000			1	
+complex	zinc	1JJE_BYS	autodock4	best RMSD in the archive	2.6600			1	
+complex	zinc	1JJE_BYS	gnina	top-1 within 2 A	0.0000			1	
+complex	zinc	1JJE_BYS	gnina	top-3 within 2 A	1.0000			1	
+complex	zinc	1JJE_BYS	gnina	top-5 within 2 A	1.0000			1	
+complex	zinc	1JJE_BYS	gnina	a pose under 2 A in the archive	1.0000			1	
+complex	zinc	1JJE_BYS	gnina	best RMSD in the archive	0.6530			1	

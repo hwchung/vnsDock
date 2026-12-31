@@ -1,0 +1,8 @@
+# MMFF94s energy of each model of confs.mol2 computed by vd_make_conformer_reservoir (as vd_compute_mmff94_score_multi 0 0 0 T 4 0: static torsions, no solvation, no electrostatics), kcal/mol
+model	energy
+1	71.7432
+2	71.2774
+3	71.6456
+4	71.6072
+5	71.2826
+6	71.7687

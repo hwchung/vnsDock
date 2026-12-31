@@ -1,0 +1,4 @@
+#FE     intra     betn    rmsd  ntor  ref   ref    torFE   hbp   hbp    hbp      pi       pi       pi   xb     xb    mmff    mm      itscore  mmff  mmff        ROTA
+#                                    rmsd  rmsd            sum   pro    lig      pi   cation       ch  vdw   elec  bonded   tor                tor tor_outof        
+#                                  wo_sym   hun                                                                      diff                knowledge peak_penalty     
+-82.821, -0.785, -15.759, 14.893, 6, 18.512, 16.212, 1.790, 6.223, 2.380, 3.843, -1.317, 0.000, -2.758, 0.000, 0.000, -72.158, -3.523, 0.000, -3.523, 0.000, 0.000

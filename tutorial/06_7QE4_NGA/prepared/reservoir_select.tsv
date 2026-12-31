@@ -1,0 +1,20 @@
+# the conformers of reservoir.mol2: k = model of the file - 1, so k 0 is
+# the docking ligand itself. pool_model = model of confs.mol2.
+# d_sel = distance to the conformers already picked when this one was picked
+# (the MaxMin criterion), d_0 = distance to the docking ligand, d_0_sup = the
+# plain heavy-atom superposition RMSD of that pair. dE = strain above the
+# lowest model of the pool. n_inv/n_amide = nitrogen inversions and amide
+# flips against the docking ligand (both wanted; a conformer with a carbon
+# inversion or another cis/trans flip was dropped).
+# distance mode 1 (torsion-invariant), symmetry 1
+k	pool_model	d_sel	d_0	d_0_sup	dE	n_inv	n_amide	name
+0	0	0.0000	0.0000	0.0000	NA	0	0	conformer_0_docking_ligand
+1	6	1.2051	1.2051	1.2981	8.4294	0	1	conformer_1_model_6
+2	4	1.0609	1.0609	1.0634	8.8622	0	1	conformer_2_model_4
+3	2	0.8682	0.8733	1.0005	0.5166	0	0	conformer_3_model_2
+4	10	0.8286	0.8286	0.8286	8.6166	0	0	conformer_4_model_10
+5	5	0.6372	0.6372	0.6372	4.4087	0	0	conformer_5_model_5
+6	7	0.4347	0.4347	0.4347	8.1294	0	0	conformer_6_model_7
+7	11	0.2288	0.5927	0.6002	7.1891	0	0	conformer_7_model_11
+8	3	0.1905	1.1554	1.2486	4.6331	0	1	conformer_8_model_3
+9	8	0.1098	0.1098	0.1098	7.0399	0	0	conformer_9_model_8

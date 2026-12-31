@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Unrefined vnsDock archives and output rankings for three selected complexes. Selected-pose and best-archive RMSDs are means over three seeds in \AA{}. Pose counts and ranks are shown separately for each seed. Overlap is prior development overlap, 1 where the complex matched development data.}
+\label{tab:cases}
+\small
+\begin{tabular}{lccc}
+\toprule
+property & \textbf{7SDD\_4IP} & \textbf{7PK0\_BYC} & \textbf{1JJE\_BYS} \\
+\midrule
+illustrates & a flexible success & a selection failure & a zinc site \\
+set & PoseBusters V2 & PoseBusters V2 & Astex Diverse \\
+docking torsions & 18 & 27 & 9 \\
+heavy atoms & 28 & 56 & 25 \\
+metal site / overlap & -- / 0 & -- / 0 & Zn / 1 \\
+top-1 within 2\,\AA{} & 3 of 3 seeds & 0 of 3 & 0 of 3 \\
+top-5 within 2\,\AA{} & 3 of 3 seeds & 0 of 3 & 0 of 3 \\
+chosen pose & 1.25 & 7.31 & 4.11 \\
+best pose in the archive & 0.63 & 1.62 & 0.57 \\
+poses under 2\,\AA{}, by seed & 761, 610, 844 & 5, 2, 1 & 82, 112, 123 \\
+first near-native output rank & 1, 1, 1 & 51, 16, 489 & 124, 11, 13 \\
+best comparator pose & 1.35 (Vina) & 0.91 (QVina2.1) & 0.65 (GNINA) \\
+\bottomrule
+\end{tabular}
+\end{table}

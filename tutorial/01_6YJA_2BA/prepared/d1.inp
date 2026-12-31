@@ -1,0 +1,904 @@
+#____________________________________________________
+# Run PARAMS 
+[Run]
+max_execution_limit = 1
+max_evaluation_limit = 5e+06
+adaptive_max_evaluation_limit_flag = 0
+adaptive_max_evaluation_limit_start = 100000
+adaptive_max_evaluation_limit_add = 100000
+max_iteration_limit = 200000
+max_thread_num = 1
+parallel_run = 0
+stop_condition = 4
+run_identification = d1
+run_description = THis is a run for test of sampling performance.
+output_level = CRITICAL # (current) 
+# output_level =  ALWAYS
+# output_level =  FATAL
+# output_level =  CRITICAL
+# output_level =  ERROR
+# output_level =  ALERT
+# output_level =  WARNING
+# output_level =  NOTICE
+# output_level =  INFORMATION
+# output_level =  DEBUG
+# output_level =  VERBOSE
+# output_level =  TALKATIVE
+random_seed = 0
+true_evaluation_stat_flag = 0
+max_true_evaluation_limit = 0
+#____________________________________________________
+# Problem PARAMS 
+[Problem]
+function_type = Docking
+dimension_size = 13
+swarm_solution_size = 50
+particle_init_type = DOCKING
+distance_type = EUCLIDEAN
+epsilon_pbest_update = 0.001
+#____________________________________________________
+# DockGeneral PARAMS 
+[DockGeneral]
+docking_run_log_file = d1_docking.log
+monitoring_file_name = d1_monitoring.log
+docking_analysis_file = d1_docking_analysis.txt
+minimize_to_remove_clash = 0
+# 0:no minimize, 1:call minimization for clash remove 
+minimize_rec_with_fixed_ligand = 0
+# 0:move ligand, 1:fix ligand (only torsional moving is allowed). 
+calc_detail_overall_closest_rmsd = 1
+gather_energy_and_rmsd_bet_localmin_refligand = 0
+gather_energy_and_rmsd_bet_localmin_xtal_ligand = 0
+gather_energy_and_rmsd_bet_localmin_early_best_pose = 0
+max_desolv_zcore_for_pose_filter = 2
+use_many_leaf_torsions_having_subtors = 1
+# 1 ==> use many leaf torsions considering sub torsions (1) 
+# 0 ==> no 
+k_torsional_subtree_refinement_value = 3
+bond_angle_perturbation = 0
+docking_pose_file = d1_poses.pdbqt
+gather_best_rmsd_to_ref_with_local_min = 0
+output_detail = 1
+# 1 ==> Basic 
+# 9 ==> Verbose 
+output_dir = out_d1/
+logging_dir = log_d1/
+use_progress_bar = 1
+#____________________________________________________
+# DockMolecule PARAMS 
+[DockMolecule]
+reference_lig_pdbqt = l_rdkit_1_single.pdbqt
+moving_lig_mol2 = l_rdkit_1_single.mol2
+moving_lig_mol2_crd_recenter_to_gridcenter = 1
+moving_lig_pdbqt = l_rdkit_1_single.pdbqt
+moving_lig_about_for_rotation = '    -0.000     -0.000     -0.000 '
+minimize_moving_lig_for_internal_strain = 0
+global_min_energy_lig_mol2 = l_rdkit_1_single.mol2
+torsdof = 6
+read_receptor_pdbqt_flag = 1
+receptor_pdbqt = p.pdbqt
+receptor_mol2 = p.mol2
+read_flexres_pdbqt_flag = 0
+flexres_pdbqt = flex.pdbqt
+cluster_analysis_coord_file_name = cluster_analysis.txt
+use_rotamer_flag = 0
+rotamer_library = 0
+use_conformer_set_pregenerated = 0
+conformer_set_pregenerated = 0
+#____________________________________________________
+# Gen3DStructure PARAMS 
+[Gen3DStructure]
+total_conf_num = 20
+distance_geometry_iteration = 5
+spe_boosting_conf_num = 5
+dg_c_cycle_num = 1500
+dg_s_cycle_num = 1500
+minimize_iteration = 2500
+max_same_energy_count = 30
+max_energy_limit = 100
+rmsd_limit = 1
+use_ring_sampling = 0
+max_conformer_for_ring = 3
+use_angle_perturbation = 0
+angle_perturbation_size = 20
+use_input_geometry = 0
+refine_in_binding_site = 0
+#1 : Generated 3d pose will be minimized in binding site.
+#0 : NO
+filter_conf_with_high_energy = 1
+#1 : YES.
+#0 : NO
+superpose_conf_to_ref = 1
+#1 : YES.
+#0 : NO
+consider_all_chirality = 0
+#1 : YES.
+#0 : NO
+output_conf_as_external_file = 1
+#1 : YES.
+#0 : NO
+import_new_molecule = 1
+#1 : YES(A new molecule should be imported from the specified file name).
+#0 : NO
+#____________________________________________________
+# PreConfSampling PARAMS 
+[PreConfSampling]
+use_conf_memory = 0
+use_translation_memory = 0
+total_conf_num = 1000
+minimize_iteration = 0
+max_energy_limit = 300
+tfd_limit = 0.1
+rmsd_limit = 0.5
+rmsd_type = 2
+#rmsd_type : 1(all-atom), 2(heavy-atom only)
+use_ring_sampling = 1
+max_conformer_for_ring = 5
+use_anglel_perturbation = 1
+use_input_geometry = 1
+output_pre_sampling = 0
+output_pre_sampling_dir = preconf/
+transmemory_write = 0
+confmemory_write = 0
+#____________________________________________________
+# DockGridmap PARAMS 
+[DockGridmap]
+ligand_types =  ' H HD C A N NA OA P  ' 
+fld_file_dir = ./
+fld_file_name = p.maps.fld
+atom_map_file_dir = ./
+atom_map_file_stem = p
+elec_map_file_name = p.e.map
+desolv_map_file_name = p.d.map
+grid_param_file_name = grid.gpf
+gen_gridmap_for_gxscore = 0
+gen_gridmap_for_autodock4 = 1
+gen_gridmap_for_sampling = 0
+gen_gridmap_for_mmff94s = 0
+#____________________________________________________
+# DockScoring PARAMS 
+[DockScoring]
+affinity_free_energy_model_type = ADT_4_1_UNBOUND_SAME_AS_BOUND
+#affinity_free_energy_model_type = UNIT_WEIGHT
+#affinity_free_energy_model_type = ADT_4_0_UNBOUND_EXTENDED
+#affinity_free_energy_model_type = ADT_4_0_UNBOUND_EXTENDED_ZINC_OPT
+#affinity_free_energy_model_type = ADT_4_1_UNBOUND_SAME_AS_BOUND
+#affinity_free_energy_model_type = ADT41_Zn
+#affinity_free_energy_model_type = GLOVE_AFFINITY_OPT_1
+#affinity_free_energy_model_type = GLOVE_AFFINITY_OPT_2
+#affinity_free_energy_model_type = GLOVE_AFFINITY_OPT_3
+#affinity_free_energy_model_type = GLOVE_AFFINITY_FROM_INPUT_FILE
+#affinity_free_energy_model_type = ADT4_AND_KBP_COMBINED
+#affinity_free_energy_model_type = VINA_1_2_5
+#affinity_free_energy_model_type = CHEMPLP
+pose_ranking_free_energy_model_type = ADT_4_1_UNBOUND_SAME_AS_BOUND
+#pose_ranking_free_energy_model_type = UNIT_WEIGHT
+#pose_ranking_free_energy_model_type = ADT_4_0_UNBOUND_EXTENDED
+#pose_ranking_free_energy_model_type = ADT_4_0_UNBOUND_EXTENDED_ZINC_OPT
+#pose_ranking_free_energy_model_type = ADT_4_1_UNBOUND_SAME_AS_BOUND
+#pose_ranking_free_energy_model_type = ADT41_Zn
+#pose_ranking_free_energy_model_type = GLOVE_POSE_RANKING_OPT_1
+#pose_ranking_free_energy_model_type = GLOVE_POSE_RANKING_OPT_2
+#pose_ranking_free_energy_model_type = GLOVE_POSE_RANKING_OPT_3
+#pose_ranking_free_energy_model_type = GLOVE_POSE_RANKING_FROM_INPUT_FILE
+#pose_ranking_free_energy_model_type = ADT4_AND_KBP_COMBINED
+#pose_ranking_free_energy_model_type = VINA_1_2_5
+#pose_ranking_free_energy_model_type = CHEMPLP
+use_custom_fe_model = 0
+parameter_library_file_name = -1
+calc_internal_electrostatic = 1
+exteral_grid_energy = 10000
+max_initial_energy = 10000
+internal_1_4_interaction_use_flag = 1
+internal_1_4_interaction_scale = 0.5
+nonpolar_hydrogen_vdw_use_flag = 0
+nonpolar_hydrogen_vdw_scale = 0.2
+carbon_vdw_radius_decrease_ligand_flag = 1
+carbon_vdw_radius_scale_ligand = 1
+carbon_vdw_radius_decrease_receptor_flag = 1
+carbon_vdw_radius_scale_receptor = 1
+display_docking_energy_per_atom = 0
+smooth = 0.5
+disordered_hydrogen = 1
+use_hbonding_penalty_for_pose_ranking = 0
+ # 1 --> Use hbonding_penalty 
+ # 0 --> Do not hbonding_penalty 
+use_hbonding_penalty_for_binding_affinity = 0
+min_bonded_energy_with_tripos_forcefield = 0
+use_tff_bonded_energy_diff_for_pose_ranking = 0
+ # 1 --> Use tff bonded energy diff for pose ranking 
+ # 0 --> Do not use it. 
+use_tff_bonded_energy_diff_for_binding_affinity = 0
+use_mmff_bonded_energy_diff_for_pose_ranking = 0
+use_mmff_bonded_energy_diff_for_binding_affinity = 0
+use_mmff_torsion_outof_peak_penalty_for_pose_ranking = 0
+use_united_atom_model = 1
+apply_curl_for_high_energy_and_gradient = 1
+curl_max_energy = 1000
+use_itscore_for_pose_ranking = 0
+use_itscore_for_autodock4_kbp_combined = 0
+itscore_potential_file_with_vol_fraction = it.data
+itscore_potential_file_for_autodock4_kbp_combined = it_kbp_combined.data
+no_calc_hydrogen_vdw = 0
+ # 1 ==> Do not calc all hydrogen associated vdw energy. 
+ # 0 ==> No effect. 
+use_soft_core_potential = 0
+soft_core_annealing_parameter_alpha = 0.5
+soft_core_vdw_alpha_exponent = 3
+soft_core_coulomb_1_minus_alpha_exponent = 6
+soft_core_desolv_1_minus_alpha_exponent = 2
+use_halogen_bond = 0
+#1 ==> Use Halogen (Cl,Br,I) Bond Potential
+#0 ==> No Halogen Bond
+charge_model_ligand = GASTEIGER
+#charge_model_ligand = GASTEIGER
+#charge_model_ligand = MMFF94
+#charge_model_ligand = EEM
+charge_model_receptor = GASTEIGER
+#charge_model_receptor = GASTEIGER
+#charge_model_receptor = AMBER94
+output_pi_ch_case = 0
+output_pi_cation_case = 0
+output_pi_pi_case = 0
+output_xbond_case = 0
+filter_pose_with_high_mmff_torsion_energy_spline = 0
+threshold_of_high_mmff_torsion_energy_spline = 30
+heavyatom_vdw_radius_decrease_ligand_flag = 0
+heavyatom_vdw_radius_scale_ligand = 1
+heavyatom_vdw_radius_decrease_receptor_flag = 0
+heavyatom_vdw_radius_scale_receptor = 1
+use_vina_potential = 0
+desolv_polar_hydrogen_receptor = 1
+intra_desolv_full = 1
+hbond_lone_pair_fix = 1
+gridbox_true_boundary = 1
+zn_rii_override = 1.48
+ligand_bonds_from_mol2 = 1
+write_ligand_nonbond_list = 0
+hbp_fixes = rnwcb
+ # letters of the H-bond penalty fixes (r a n w f c b t; default rnwcb), 0 for none
+hbond_deriv_fix = 0
+pi_fixes = obhkrnlmqw
+ # letters of the pi-pi / pi-cation / CH-pi fixes (o b h p k r a n l m q w; default obhkrnlmqw, 0 = none)
+receptor_fixes = es
+ # letters of the receptor fixes (e: pocket of whole residues, s: per-residue sums; default es, 0 = none)
+adt_grad_fix = 0
+pose_rank_rule = 1
+rescoring_free_energy_model_type = CHEMPLP
+vina_refine_poses = 1
+vina_search_cap = 1000
+vina_num_modes = 9
+vina_energy_range = 3
+vina_min_rmsd = 1
+intra_ligand_weight_elec = 1
+intra_ligand_weight_vdw = 1
+intra_ligand_weight_hbond = 1
+intra_ligand_weight_desolv = 1
+intra_ligand_attraction_lambda = 0.75
+intra_ligand_elec_attraction_lambda = -1
+chemplp_model = M3
+chemplp_weights = 0
+chemplp_refine_poses = 0
+intra_ligand_model = 0
+intra_chemplp_scale = 0.109
+intra_chemplp_weight_tors = 2
+intra_chemplp_weight_clash = 1
+#____________________________________________________
+# DockRmsd PARAMS 
+[DockRmsd]
+rmstol = 2.00
+use_only_heavy_atom_for_ligand_rmsd_calc = 1
+use_heavy_atom_and_polarh_for_ligand_rmsd_calc = 0
+use_hungarian_matching_rmsd = 0
+use_atom_type_symmetry_rmsd = 1
+reference_ligand_calc_rmsd = 1
+rms_atoms_ligand_only = 1
+#____________________________________________________
+# DockPoseRefine PARAMS 
+[DockPoseRefine]
+use_pose_refinement = 0
+# 1 ==> Use pose refinement with LBFGS minimization 
+# 0 ==> No 
+receptor_constraint_type = BB_SC_HEAVY_ATOM
+# receptor_constraint_type =  ALL_BACK_BONE_ATOM
+# receptor_constraint_type =  BB_HEAVY_ATOM
+# receptor_constraint_type =  BB_SC_NON_FLIPPABLE_HEAVY_ATOM
+# receptor_constraint_type =  BB_SC_HEAVY_ATOM
+# receptor_constraint_type =  BB_ALL_SC_HEAVY_ATOM
+# receptor_constraint_type =  ALL_ATOM
+# receptor_constraint_type =  BB_SC_HEAVY_ATOM_ALONG_LIG_HEAVY
+# receptor_constraint_type =  BB_HEAVY_ATOM_ALONG_LIG_HEAVY
+# receptor_constraint_type =  BB_CA_CO
+# receptor_constraint_type =  BB_CA_CO_N
+# receptor_constraint_type =  SC_HEAVY_ATOM
+# receptor_constraint_type =  SC_ALL_ATOM
+# receptor_constraint_type =  LIG_HEAVY_ATOM
+# receptor_constraint_type =  LIG_ALL_ATOM
+distance_from_ligand_to_define_pocket = 6
+#This distance will be used to define binding site(pocket) for
+#pose minimization with LBFGS method.
+lbfgs_iteration_number = 1000
+lbfgs_max_same_energy_count = 50
+lbfgs_max_gradient = 0.1
+use_mmff94_electrostatic_energy = 0
+# 1 ==> Use MMFF94 electrostaic energy term for pose refinement. 
+# 0 ==> No(default) 
+use_solv = 0
+# 1 ==> Use GB solvation (STILL method) term for pose refinement. 
+# 0 ==> No(default) 
+solvation_type = 1
+# solvation model of the pose refinement when use_solv = 1: 1 ==> Still GB (default), 2 ==> AGBNP3 
+use_born = 0
+use_adt4_desolvation = 0
+# 1 ==> Use(default) Autodock4 desolvation (charge-based) term for pose refinement. 
+# 0 ==> No 
+#____________________________________________________
+# DockVirtualScreening PARAMS 
+[DockVirtualScreening]
+virtual_screening_flag = 0
+#1: virtual screening mode is on.
+#0: no virtual screening mode.
+use_multiple_mol2_flag = 0
+ligand_list_file = vs_ligand_file_list
+range_start = 0
+range_end = -1
+#-1 means that the end of ligand list.
+rank_by_fitness = 7
+#1 : RANK_BY_GLOVE_FREE_ENERGY
+#2 : RANK_BY_ITSCORE_GA 
+#3 : RANK_BY_ITSCORE_GA_NORMALIZED 
+#4 : RANK_BY_ITSCORE_GA_NORMALIZED_HBP 
+#5 : RANK_BY_ITSCORE_GA_TOR_NORMALIZED 
+#6 : RANK_BY_ITSCORE_GA_TOR_NORMALIZED_HBP 
+#7 : RANK_BY_AUTODOCK_AND_ITSCORE_COMBINED 
+#8 : RANK_BY_MULTIPLE_ENERGY 
+#9 : RANK_BY_ADT40_FREE_ENERGY 
+#    9 ranks by the AutoDock-4 free energy (intra + inter + tors) of the pose chosen by the
+#    hybrid score (AutoDock 4 + MMFF strain + H-bond and pi terms), not of the AutoDock-4
+#    best pose. The rank file also gives INTER_PLUS_TORS (inter + tors) of that pose.
+#10 : RANK_BY_VINA_AFFINITY (needs Vina rescoring, rescoring_free_energy_model_type = VINA_1_2_5)
+#11 : RANK_BY_CHEMPLP_TOTAL (needs CHEMPLP rescoring, rescoring_free_energy_model_type = CHEMPLP)
+rank_output_file = vs_rank_output.txt
+output_detail = 1
+#1 : small 
+#2 : basic 
+#3 : verbose (all poses resulted from general docking)
+conf_seq_in_screening = 0
+#The sequence of a conformer in screening now.
+conf_name_in_screening = conf_1
+#The name of a conformer in screening now.
+debug_virtual_screening = 0
+use_refinement_mode = 0
+#use_refinement_mode indicates that a screening job will begin using the given poses
+#    without any perturbation or changes of poses.
+#1: refinement mode is ON. --> The current given poses will be refined further.
+#0: refinement mode is OFF. --> Then normal dockign will begin with the random 
+#    perturbation of all initial poses.
+ligand_prep_ad4_fixes = qpnshm
+#AutoDock-4 preparation fixes applied when a library molecule is turned into the
+#    docked ligand, as vd_mol2_to_pdbqt -fx: q (charge seeds), p (N parameters),
+#    n (N type), s (S type), h (H on S), m (methyl bond is not a torsion).
+#    Default qpnshm (the default of the preparation tools); 0 = none (before 2026-10-20).
+#____________________________________________________
+# DockSamplingBox PARAMS 
+[DockSamplingBox]
+gridbox_scaling_for_docking = 0
+use_custom_sampling_box = 0
+custom_sampling_box_center_x = -2.93678e-05
+custom_sampling_box_center_y = -1.03221e-08
+custom_sampling_box_center_z = -1.45948e-05
+custom_sampling_box_len_x = 10
+custom_sampling_box_len_y = 10
+custom_sampling_box_len_z = 10
+#____________________________________________________
+# Vns PARAMS 
+[Vns]
+vns_run_type = 10
+# 1 RUN_TYPE_1
+# 2 DELTA_BFIT
+# 3 CENTER_BIASED
+# 4 CENTER_BIASED_TRANS_ONLY
+# 5 CENTER_BIASED_SHAKE_CORE_ONLY
+# 6 CENTER_BIASED_SHAKE_CORE_RANDOM_NONCORE
+# 7 CENTER_BIASED_SHAKE_CORE_RANDOM_NONCORE_TWO_STAGE
+# 8 CENTER_BIASED_SHAKE_CORE_RANDOM_NONCORE_PROB_MODEL
+# 9 CENTER_BIASED_SHAKE_CORE_RANDOM_NONCORE_LONG_PEPTIDE
+# 10 CENTER_BIASED_SHAKE_MULTI_DISTRIBUTION
+# 11 CENTER_BIASED_SHAKE_MULTI_DISTRIBUTION_EXP1
+# 12 CENTER_BIASED_SHAKE_MULTI_DISTRIBUTION_THREE_PHASE
+# 13 CENTER_BIASED_SHAKE_MULTI_DISTRIBUTION_THREE_PHASE_GLOVE_ENGY
+# 14 CENTER_BIASED_SHAKE_MULTI_DISTRIBUTION_FOR_SCFLEX
+# 15 CENTER_BIASED_SHAKE_MULTI_DISTRIBUTION_WITH_CONFORMER_THOMPSON_SAMPLING
+# 16 CENTER_BIASED_DELTA_BFIT
+# 17 RUN_TYPE_5
+# 18 RUN_NO_RECENTER_ON_SUCCESS
+# 19 RIGIDBODY_ONLY_CENTER_BIASED_DELTA_BFIT
+# 20 RUN_NUMERIC
+# 21 VINA_ILS
+num_neighborhood = 22
+adaptive_num_neighborhood_flag = 0
+adaptive_num_neighborhood_add = 3
+num_local_search_min = 1
+num_local_search_max = 3
+local_search_strategy = 43
+# 1 HJ_NUMERIC
+# 2 HJ_ALL_DOF
+# 3 HJ_ALL_HJ_K_TorSubtree
+# 4 HJ_RBODYONLY
+# 5 HJ_ALL_RBodyOnly_LEAF_TOR
+# 6 HJ_RBody_HJ_ALL_HalfDOF_ThirdDOF
+# 7 HJ_ALL_HJ_HalfDOF_ThirdDOF
+# 8 HJ_HalfDOF_HJ_LeafTor_RBODY
+# 9 HJ_SmallFit_HJ_HalfDOF_HJ_LeafTor
+# 10 HJ_SWLS_LeafTor_HJ_RBody
+# 11 HJ_HR_LeafTor_HJ_RBody
+# 12 HJ_HR_Trans_LeafTor_DOF
+# 13 HJ_HR_Trans_LeafTor_GaussianPCov
+# 14 HJ_SmallFit_HR_TRANS_Leaf_GaussianPCov
+# 15 HJ_HR_ALLDOF_GaussianPCov
+# 16 HJ_HR_RBodyLeafTor_GaussianPCov_HR_TransLeafTor_Fine
+# 17 HR_ALLDOF_HJ_AllDOF
+# 18 HR_ALLDOF_HJAll_HR_TransLeafTor
+# 19 HR_Tor_HJ_ALL_HR_TransLeafTor_FINE
+# 20 HR_ALLDOF_FixedPCov_HJ_TorSystematic
+# 21 HJ_HR_RBODY_HR_TransLeafTor_Fine
+# 22 HJ_ALL_HR_FlexResidueTOR_HR_RBODY_LeafTor_GaussianPCov_HR_Trans_LeafTor_Fine
+# 23 HJ_HR_RBODY_LEAFTOR_GaussianPCov_HR_Trans_LeafTor_DFRPRMN_FlexResidueTor
+# 24 HJ_FitSmall_Strang_LBFGSB_HJ_LEAF_OR_RBODY
+# 25 HJ_FitLessThan100_BFGS_Min_Cartesian
+# 26 HJ_Fit_LessThan100_BFGS_DOF
+# 27 HJ_BFGS_DOF
+# 28 HJ_NegativeFit_BFGS_DOF
+# 29 BFGS_DOF
+# 30 BFGS_DOF_MMFF94s
+# 31 LBFGS_MINIROT
+# 32 LBFGS_MINIROT_SCFLEX
+# 33 HJ_FitLimit_LBFGS_MINIROT
+# 34 HJ_FitLimit_Clash_LBFGS_MINIROT
+# 35 RotAxis_HJ_FitLimit_Clash_LBFGS_MINIROT
+# 36 RotAxis_LBFGS_MINIROT
+# 37 RotAxis_HJ_FitLimit_ClashRemove
+# 38 RotAxis_HJ_FitLimit_Clash_LBFGS_MINIROT_BoundCheckLoose
+# 39 BFGS_RIGIDBODY_RodriguesRot
+# 40 FIRE_RIGIDBODY_RodriguesRot
+# 41 RotAxis_LBFGS_MINIROT_AND_SHORT_BFGS_RIGIDBODY_RodriguesRot
+# 42 LBFGS_JOINT
+# 43 RotAxis_LBFGS_JOINT
+# 44 RotAxis_VINA_BFGS
+# 45 VINA_BFGS
+# 46 LS_USER_TYPE_8
+# 47 LS_USER_TYPE_9
+# 48 LS_USER_TYPE_10
+# 49 LS_USER_TYPE_11
+# 50 CHOOSE_LOCSRCH_RANDOMLY_FROM_GIVEN_LIST
+local_search_set = ' 41 '
+no_improve_max_for_neighborhood_change = 100
+sampling_ratio = 1
+reset_center_position = CHOOSE_TYPE_RANDOM # (current) 
+skewness = 0.2
+current_best_idle_time_max = 100
+try_minimization_after_idle_time_max = 0
+shake_distribution_set = ' 13 '
+# shake_distribution type 
+# 1 Linf_Uniform
+# 2 Linf_Uniform_TorsionE
+# 3 Linf_Uniform_SplineTorsionE
+# 4 Linf_Uniform_Diversity
+# 5 Linf_Uniform_Peptide
+# 6 Linf_Gaussian
+# 7 L1_Uniform
+# 8 L1_Uniform_Special
+# 9 L2Sphere_trans_Random_rot_Linf_dih
+# 10 L2Sphere_trans_Random_rot_Linf_dih_TorsionE
+# 11 L2Sphere_trans_Random_rot_Linf_dih_SplineTorsionE
+# 12 L2Sphere_trans_scaled_Random_rot_Linf_dih
+# 13 Vina_Mutation_Shell
+shake_type = 0
+shake_try_number = 5
+shake_energy_difference_allowed = 1000
+shake_trans_scaling = 0.5
+use_biased_shaking_with_torsions = 1
+num_biased_shaking_with_torsions = 3
+update_center_with_metropolis = 0
+start_temp = 1000
+end_temp = 0
+update_gbest_with_hyperretangular_ls = 1
+try_refine_on_not_any_case_of_best_pos_improvement_along_nshell_walking = 0
+use_probability_density_function_of_sampling = 0
+use_shaking_with_pdf_of_sampling = 0
+output_probability_density_function_of_sampling = 0
+use_refinement_with_gaussian_shaking = 0
+fit_ratio_for_gaussian_shaking_start = 0.5
+use_global_sampling_flag = 0
+global_sampling_max_evaluation = 100000
+global_sampling_use_weak_loc_search = 0
+global_sampling_shake_try_num = 5
+neighborhood_change_type = 1
+#1 : default 
+#2 : Exp1 (ITSCORE Biased) 
+#3 : Exp2 (ITSCORE and MMFF94s Knowledge Based Torsion) 
+shaking_log_flag = 0
+initialize_center_position = 1
+use_sampling_grid = 0
+refinement_sampling_ratio = 1
+#This will be used to refine the poses resulted from the normal VNS Run.
+#This should be less than the nomal sampling_ratio 
+refinement_max_eval_ratio = 2
+#max_evaluation_num = max_evaluation_num * refinement_max_eval_ratio.
+refinement_top_k_num = 3
+#This number of top poses will be used to refine their qualities with the above
+#the refinement_sampling_ratio.
+trajectory_log_flag = 0
+# start_pose_mol2 = 'file'   (not set)
+# polish_pose_mol2 = 'file'   (not set)
+periodic_torsion_flag = 1
+pso_restart_fix_flag = 1
+group_move_flag = 0
+group_move_max_torsions = 3
+group_move_rigid_share = 0
+rmsd_shell_flag = 0
+rmsd_shell_max = 3
+rmsd_shell_min = 0.3
+rmsd_shell_steepness = 1.5
+periodic_local_box_flag = 1
+rmsd_shell_torsions = 0
+ls_stat_flag = 0
+# ls_replay_file = 'file'   (not set)
+ls_replay_mode = 0
+ls_replay_strategy = 31
+ls_replay_certify = 0
+ls_replay_trace = 0
+lbfgs_two_loop_fix = 0
+lbfgs_periodic_step = 0
+rgd_scale_consistent = 0
+grad_consistent = -1
+ls_fixed_settings = 0
+ls_stop_rule = 0
+ls_no_box_abort = 0
+ls_joint_maxiter = 300
+ls_joint_stpmax = 1
+ls_joint_memory = 20
+ls_vina_steps = 0
+re_hook_flag = 0
+# re_exchange_dir = 'file'   (not set)
+re_slot_index = 0
+re_epoch_evaluations = 0
+re_reset_best_flag = 2
+# re_reservoir_file = 'file'   (not set)
+re_poll_ms = 200
+re_timeout_s = 600
+re_proposal_mode = 0
+presample_flag = 0
+presample_conf_per_torsion = 5
+presample_conf_min = 10
+presample_conf_max = 200
+presample_conf_pool_factor = 3
+presample_conf_rmsd = 0.5
+presample_conf_intra_ewin = 20
+presample_place_trials = 20
+presample_place_min = 4
+presample_place_total_min = 40
+presample_rigid_maxiter = 100
+presample_landmark_rmsd = 1
+presample_landmark_max = 300
+presample_landmark_ewin = 15
+presample_start_mode = 1
+presample_bank_offer = 1
+presample_map_flag = 1
+presample_map_sigma = 3
+presample_map_hd_a = 2
+presample_map_hd_b = 8
+presample_map_ld_a = 1
+presample_map_ld_b = 8
+presample_map_imix = 0.001
+presample_map_presteps = 100
+presample_map_global = 1
+presample_map_gsteps = 3
+presample_map_out = 0
+presample_shake_prob = 0
+presample_shake_mode = 1
+presample_shake_temp = 2
+presample_shake_novelty = 1
+presample_vns_frac = 0.2
+presample_map_sweep = 0
+presample_vns_merge = 0
+presample_conf_engine = 1
+presample_tor_pool_factor = 5
+presample_tor_attempt_factor = 5
+presample_tor_clash_scale = 0.75
+presample_conf_rmsd_rule = 0
+presample_conf_rg_factor = 0.4
+presample_conf_rmsd_min = 1
+presample_conf_rmsd_max = 3
+mutation_shell_log_flag = 0
+mutation_shell_tor_grow = 1
+mutation_shell_tor_clash_scale = 0.75
+mutation_shell_tor_tries = 20
+res_flag = 1
+res_file = 'reservoir.mol2'
+res_max_conformers = 10
+res_segments = 10
+res_order = 0
+res_interval_evals = 0
+res_anchor_mode = 0
+res_anchor_ewin = 3
+res_accept_rule = 0
+res_accept_margin = 0
+res_accept_temp = 300
+res_proposal_mode = 0
+res_reset_best_flag = 2
+# res_strain_file = 'file'   (not set)
+res_rank_penalty = 0
+# res_weight_file = 'file'   (not set)
+res_log_flag = 0
+res_restart_flag = 0
+ils_temperature = 1.2
+ils_mutation_amplitude = 2
+ils_global_steps = 0
+ils_start_mode = 0
+ils_multistart = 0
+ils_log_flag = 0
+mutation_shell_kmax_tor = 0
+mutation_shell_anchor_prob = 0
+mutation_shell_anchor_min_tor = 10
+mutation_shell_anchor_min_heavy = 3
+mutation_shell_anchor_cutoff = 4
+mutation_shell_anchor_branch_rule = 0
+mutation_shell_anchor_try = 0
+mutation_shell_anchor_noscan = 0
+rot_axis_scan_mode = 0
+#____________________________________________________
+# VnsExhaustive PARAMS 
+[VnsExhaustive]
+run_type = 1
+#1 : basic VNS(Variable Neighborhood Search)
+#2 : vns_TFD_RMSD 
+#3 : VNS + MH(Metropolis-Hasting)
+#4 : VNS + WL(Wang-Landau algorithm)
+#5 : MCM + MH(Metropolis-Hasting algorithm)
+#6 : MCM + WL(Wang-Landau algorithm)
+num_neighborhood = 22
+num_local_search_min = 1
+num_local_search_max = 3
+sampling_ratio = 1
+shake_try_number = 1
+mcm_with_metropolis_hasting = 0
+mcm_with_wang_landau = 0
+mcm_iteration_num = 10000
+mcm_monte_carlo_sweep = 500
+mcm_temperature = 298
+all_atom_minimization = 0
+wl_energy_min = -10
+wl_energy_max = 0
+wl_num_energy_levels = 100
+wl_flatness_limit = 0.8
+minimize_gradient_rms_limit = 0.15
+num_lbfgs_iteration = 500
+show_exhaustiveness = 0
+#____________________________________________________
+# ConformationBank PARAMS 
+[ConformationBank]
+conformation_bank_use_flag = 0
+candidate_list_use_flag = 0
+candidate_list_rgyr_use_flag = 0
+conformation_bank_number = 50
+candidate_list_number = 50
+prop_delete_candidate_list = 0.8
+conformation_bank_distance_type = EUCLIDEAN
+conformation_bank_print_distmatrix = 0
+conformation_bank_print_run_info = 0
+start_cutoff = 2
+end_cutoff = 1
+start_cutoff_candidate_list = 3
+end_cutoff_candidate_list = 2
+write_pdbqt_file = 0
+candidate_list_update_algorithm = 3
+candidate_list_update_iteration_max = 5000
+candidate_list_update_eps = 0.0001
+pdbqt_file_name_suffix = Confbank_
+sampling_xray_neighbor = 0
+allowed_max_energy_for_confbank = 10
+nearest_dist_limit_for_diversify = 0.5
+use_gaussian_conf_bank = 0
+#0 : Do not use gaussian conf bank.
+#1 : Use gaussian conf bank with 5 different dist cutoffs
+#    to sample poses having gaussian distribution 
+#    with biased to near crystal structures.
+#____________________________________________________
+# PoseBank PARAMS 
+[PoseBank]
+use_pose_bank_flag = 1
+max_pose_number = 5000
+allowed_energy_range = 15
+use_pose_with_positive_energy = 0
+tfd_limit = 0.1
+tntd_limit = 0.1
+rmsd_limit = 1
+rmsd_type = 2
+#1 : RMSD with all atoms.
+#2 : RMSD with only heavy atoms.
+use_torsion_vicinity = 0
+#1 : Use torsional vicinity (with angle in degree) instead of TFD.
+#0 : Use TFD with RMSD for keeping diversity of poses.
+torsion_vicinity = 30
+#Torsional vicity in degree, default is 30.
+try_refinement_after_vns_with_gridenergy = 0
+try_further_refinement_with_mmff94s = 0
+try_further_refinement_adt4_itscore_with_hooke_jeeves = 0
+#pose fond VNS search will be refined further 
+#by HookeJeeves derivative-free search and ITScore energy.
+#This will remove some steep ITScore energy part of given pose.
+hjmin_iter_max = 2
+hjmin_eval_max = 5000
+hjmin_rmsd_limit = 1
+calc_hbp_penalty = 0
+calc_mmff94_internal_energy = 0
+use_xbond_interaction_energy = 0
+use_pi_interaction_energy = 0
+rank_fitness_weight_itscore = 0
+#priority fitness = rank(it) / K * w_it + rank(adt) / K * w_adt + hbp_tot * w_hbp
+#The priority fitness will be used to select top ranked poses.
+rank_fitness_weight_adtscore = 1
+rank_fitness_weight_hbpenalty = 0
+output_pose_file = 1
+output_rmsd_score_correlation = 1
+resetup_protein_ligand_complex_for_refine = 1
+show_pose_bank_status = 0
+use_sdf_output_format = 0
+calc_buried_surf_ratio_and_gyr = 0
+filter_pose_with_atomic_clash_using_first_zero_density_dist = 0
+#1 : Poses with atomic clashes based on first_zero_density_dist will be removed.
+#0 : No filtering of poses.
+collect_whole_poses_flag = 0
+collect_whole_poses_file = whole_poses.mol2
+diversity_rule = 1
+#1 : RMSD only (rmsd_limit), with the insertion rule of Vina's output container (default).
+#0 : a pose is new if RMSD > rmsd_limit or TFD > tfd_limit (before).
+#2 : contact-adaptive: the RMSD radius falls from cab_eps_max to cab_eps_min
+#    as the receptor contact engagement of the pose rises (cab_* keys).
+cab_eps_min = 1
+cab_eps_max = 2.5
+cab_q0 = 0.6
+cab_tau = 0.08
+cab_contact_k = 4
+cab_contact_delta = 0.5
+cab_size_flag = 0
+cab_size_nref = 25
+cab_size_lo = 0.8
+cab_size_hi = 1.5
+cab_symmetry_rmsd = 1
+cab_ifp_flag = 0
+cab_ifp_s_lo = 0.3
+cab_ifp_s_hi = 0.6
+cab_ifp_min_features = 3
+cab_match_rule = 0
+cab_evict_rule = 1
+cab_lambda = 1
+offer_log_flag = 0
+replay_offer_file = none
+replay_settings_file = none
+replay_verify = 0
+output_diversity_rmsd = 2
+#Order of the ranked output poses (<run>_pose_bank_top_ranked_all.*): a pose comes
+#first when its symmetry-corrected heavy-atom RMSD to every better-ranked pose
+#already kept is at least this value (A, default 2.0); the others follow; both
+#groups in free energy order. 0 : free energy order only.
+cab_measure = 0
+#diversity_rule 2 only. 0 : the RMSD radius of a pair is min(eps(Q_x), eps(Q_j)) of
+#    the contact engagements (default). 1 : it is eps(CMS_xj) of the contact mode score
+#    of the pair (contact patterns ligand heavy atom x receptor heavy atom or residue,
+#    cab_cmp_* keys), from cab_eps_min (different patterns) to cab_eps_max (same).
+cab_cmp_unit = 0
+cab_cmp_cutoff = 4.5
+cab_cmp_soft = 0
+cab_cmp_k = 4
+cab_cmp_symmetry = 1
+cab_cms_c0 = 0.6
+cab_cms_tau = 0.05
+cab_cms_min_contacts = 3
+#____________________________________________________
+# PatternSearch PARAMS 
+[PatternSearch]
+pattern_search_rho = 0.84
+pattern_search_rho_backbone = 0.14
+pattern_search_eps = 1e-06
+pattern_search_itr_max = 500
+pattern_search_eval_max = 1897
+swarmbest_pattern_search = 0
+update_newbest_epsilon = 1e-05
+allowed_successive_fail_max = 50
+init_delta_position_type = 0
+determine_ls_parameter_from_dimsize = 1
+#____________________________________________________
+# SobolSampling PARAMS 
+[SobolSampling]
+use_sobol_sampling_flag = 0
+#1: YES, 0: NO. 
+num_sobol_qausi_sequence = 20000
+#Sobol quasi sequence will be generated as many as 20000
+#Note that sobol quasi seq has the property of highly dispersive each other.
+#and they are distributed evenly in the n-dim space than uniform random sequence.
+num_low_energy_sequence = 1000
+try_multi_dimensional_scaling_flag = 0
+#1: YES, 0: NO. 
+#MDS is useful to visualize solution space in 2-dim for easy analysis.
+mds_dim_size = 2
+#2: Default. 
+mds_iteration_num = 3
+#3: Default. (It will consume minimal computing resource). 
+mds_distance_matrix_type = 1
+#1 : use Euclidean distance
+#2 : use Manhatten distance
+#3 : use RMSD
+write_mds_result_flag = 0
+mds_output_file = mds_output.txt
+mds_ref_output_file = mds_ref_output.txt
+#____________________________________________________
+# DockCavityMapping PARAMS 
+[DockCavityMapping]
+use_cavity_mapping = 0
+#1: Yes, use cavity mapping, 
+#0: No use of cavity mapping.
+site_mapper_type = 1
+#1: Two sphere method.
+#2: Reference ligand site mapping.
+radius = 10
+#radius of cavity mapping region (10.0:default).
+small_sphere = 1.5
+#radius of small probe (1.5:default).
+large_sphere = 4
+#radius of large probe (4.0:default).
+vol_incr = 0
+#Receptor atom radius increment for excluded volume (0.0:default).
+#____________________________________________________
+# QuasiNewtonParam PARAMS 
+[QuasiNewtonParam]
+LBFGS_fctmin = -1e+06
+#the minimum objective function value to finish search
+LBFGS_grdmin = 1e-06
+#the minimum value of gradient RMS value to finish search
+LBFGS_xmovemin = 1e-06
+#the minimum value of coordinate RMS value to finish search
+LBFGS_msav = 20
+#the number of memory columns to approximate hessian
+#msav should be calculated from the minimum between LBFGS_maxsav 
+#     and the number of degree freedom of problems
+#     msav = min(nvar, maxsav)
+LBFGS_maxsav = 20
+#max number of memory columns to approximate hessian
+LBFGS_maxerr = 5
+#maximum number of allowed errors
+LBFGS_maxiter = 1000
+#maximum number of iterations
+LBFGS_iprint = 1
+LBFGS_iwrite = 0
+line_search_stpmin = 1e-16
+#the minimum size of step move
+line_search_stpmax = 2
+#the maximum size of step move
+line_search_cappa = 0.9
+#stringency of line search (0=tight < cappa < 1=loose)
+#(fabs(sg_b < sg_0) <= lsp.cappa)
+#Note that cappa (KAPPA) is used to compare the ratio of gradient change between
+#current and previous iterations and if less than cappa, then it will return.
+#So cappa is small, then it means a stringent line search.
+line_search_slpmax = 10000
+#This should not be changed
+#slpmax is used to compare the difference between gradient changes.
+#scale step size (decrease) if initial gradient change is too large.
+#(fabs(sg_b < sg_a) >= lsp.slpmax) then step = step / 10.0.
+line_search_angmax = 180
+#maximum angle between search direction and -gradient
+line_search_intmax = 5
+#maximum number of interpolations during line search
+line_search_ncall_max = 100
+#maximum number of evaluation calls during line search
+ROT_RGD_minimize_gradient_rms_limit = 0.15
+#used to give the grad rmsd limit for minimization of docking poses.
+ROT_RGD_use_strong_minimizer = 0
+#1:TRUE, 0:FALSE (default)
+ROT_RGD_iteration_num = 4
+#4:(default)
+use_search_log_file = 0
+#1:TRUE, 0:FALSE (default)
+search_log_file_name = 0

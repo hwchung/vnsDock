@@ -1,0 +1,49 @@
+kind	case	id	actor	measure	value	lo	hi	n	note
+complex	scoring	7PK0_BYC	-	set	pb				rule: a pose under 2 A in the archive on every seed, never ranked first
+complex	scoring	7PK0_BYC	-	rotatable bonds	27				the most flexible complex whose right pose the pipeline finds and does not choose, while a cheaper tool chooses it
+complex	scoring	7PK0_BYC	-	heavy atoms	56				
+complex	scoring	7PK0_BYC	-	metal	-				
+complex	scoring	7PK0_BYC	-	cluster	124				leak flag 0
+complex	scoring	7PK0_BYC	P-VNS	top-1 within 2 A	0.0000			3	
+complex	scoring	7PK0_BYC	P-VNS	top-3 within 2 A	0.0000			3	
+complex	scoring	7PK0_BYC	P-VNS	top-5 within 2 A	0.0000			3	
+complex	scoring	7PK0_BYC	P-VNS	a pose under 2 A in the archive	1.0000			3	
+complex	scoring	7PK0_BYC	P-VNS	RMSD of the chosen pose	7.3072			3	
+complex	scoring	7PK0_BYC	P-VNS	best RMSD in the archive	1.6245			3	
+complex	scoring	7PK0_BYC	P-VNS	the AD4 ranking is within 2 A	0.0000			3	
+complex	scoring	7PK0_BYC	P-VNS	RMSD of the AD4 ranking	4.6126			3	
+complex	scoring	7PK0_BYC	P-VNS	best RMSD of a local minimum	1.5656			3	
+complex	scoring	7PK0_BYC	P-VNS	evaluations to the first minimum under 2 A	725979.3333			3	
+complex	scoring	7PK0_BYC	P-VNS	evaluations used	5108167.0000			3	
+complex	scoring	7PK0_BYC	P-VNS	CPU seconds	4148.0600			3	
+complex	scoring	7PK0_BYC	P-VNS-k0	top-1 within 2 A	0.0000			3	
+complex	scoring	7PK0_BYC	P-VNS-k0	top-3 within 2 A	0.0000			3	
+complex	scoring	7PK0_BYC	P-VNS-k0	top-5 within 2 A	0.0000			3	
+complex	scoring	7PK0_BYC	P-VNS-k0	a pose under 2 A in the archive	1.0000			3	
+complex	scoring	7PK0_BYC	P-VNS-k0	RMSD of the chosen pose	5.1717			3	
+complex	scoring	7PK0_BYC	P-VNS-k0	best RMSD in the archive	1.6517			3	
+complex	scoring	7PK0_BYC	vina	top-1 within 2 A	0.0000			1	
+complex	scoring	7PK0_BYC	vina	top-3 within 2 A	1.0000			1	
+complex	scoring	7PK0_BYC	vina	top-5 within 2 A	1.0000			1	
+complex	scoring	7PK0_BYC	vina	a pose under 2 A in the archive	1.0000			1	
+complex	scoring	7PK0_BYC	vina	best RMSD in the archive	1.2550			1	
+complex	scoring	7PK0_BYC	qvina21	top-1 within 2 A	1.0000			1	
+complex	scoring	7PK0_BYC	qvina21	top-3 within 2 A	1.0000			1	
+complex	scoring	7PK0_BYC	qvina21	top-5 within 2 A	1.0000			1	
+complex	scoring	7PK0_BYC	qvina21	a pose under 2 A in the archive	1.0000			1	
+complex	scoring	7PK0_BYC	qvina21	best RMSD in the archive	0.9130			1	
+complex	scoring	7PK0_BYC	psovina	top-1 within 2 A	0.0000			3	
+complex	scoring	7PK0_BYC	psovina	top-3 within 2 A	0.0000			3	
+complex	scoring	7PK0_BYC	psovina	top-5 within 2 A	0.0000			3	
+complex	scoring	7PK0_BYC	psovina	a pose under 2 A in the archive	0.0000			3	
+complex	scoring	7PK0_BYC	psovina	best RMSD in the archive	6.5367			3	
+complex	scoring	7PK0_BYC	autodock4	top-1 within 2 A	0.0000			1	
+complex	scoring	7PK0_BYC	autodock4	top-3 within 2 A	0.0000			1	
+complex	scoring	7PK0_BYC	autodock4	top-5 within 2 A	0.0000			1	
+complex	scoring	7PK0_BYC	autodock4	a pose under 2 A in the archive	0.0000			1	
+complex	scoring	7PK0_BYC	autodock4	best RMSD in the archive	5.4260			1	
+complex	scoring	7PK0_BYC	gnina	top-1 within 2 A	0.0000			1	
+complex	scoring	7PK0_BYC	gnina	top-3 within 2 A	0.0000			1	
+complex	scoring	7PK0_BYC	gnina	top-5 within 2 A	1.0000			1	
+complex	scoring	7PK0_BYC	gnina	a pose under 2 A in the archive	1.0000			1	
+complex	scoring	7PK0_BYC	gnina	best RMSD in the archive	1.4800			1	

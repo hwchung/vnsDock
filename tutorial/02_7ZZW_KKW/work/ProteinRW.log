@@ -1,0 +1,728 @@
+BEGIN to Protein::readPDB(char *filename) = p_h.pdb
+PDB atom number = 17761 
+Protein atom container size = 17761
+Begin to PostProcessingForTopology!!
+#1 ResizeSubMoleculeList() !!
+#2 EmbodySubMolecule() !!
+#3 SetStdResidueForSubMolecule() !!
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = PEG
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = PEG
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = PG4
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = EDO
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = PEG
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = ZN
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = CA
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = KZF
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = EDO
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = PEG
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = PEG
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = PEG
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = PEG
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = EDO
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = ZN
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = CA
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = PG4
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = PEG
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = EDO
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = EDO
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = ZN
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = CA
+#4 NormalizeProteinAtomNames() !!
+#5 FindStdAtomIndexes() !!
+Dummy sybyl atom type for 14 HB3 HIS 33 A
+Dummy MMFF94 atom type for 14 HB3 HIS 33 
+SubMolecule resID = 33, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 33 A
+Dummy MMFF94 atom type for 17 HE2 HIS 33 
+SubMolecule resID = 33, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 38 A
+Dummy MMFF94 atom type for 14 HB3 HIS 38 
+SubMolecule resID = 38, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 38 A
+Dummy MMFF94 atom type for 17 HE2 HIS 38 
+SubMolecule resID = 38, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 44 A
+Dummy MMFF94 atom type for 14 HB3 HIS 44 
+SubMolecule resID = 44, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 44 A
+Dummy MMFF94 atom type for 17 HE2 HIS 44 
+SubMolecule resID = 44, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 62 A
+Dummy MMFF94 atom type for 14 HB3 HIS 62 
+SubMolecule resID = 62, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 62 A
+Dummy MMFF94 atom type for 17 HE2 HIS 62 
+SubMolecule resID = 62, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 73 A
+Dummy MMFF94 atom type for 14 HB3 HIS 73 
+SubMolecule resID = 73, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 145 A
+Dummy MMFF94 atom type for 14 HB3 HIS 145 
+SubMolecule resID = 145, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 146 A
+Dummy MMFF94 atom type for 14 HB3 HIS 146 
+SubMolecule resID = 146, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 172 A
+Dummy MMFF94 atom type for 14 HB3 HIS 172 
+SubMolecule resID = 172, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 172 A
+Dummy MMFF94 atom type for 17 HE2 HIS 172 
+SubMolecule resID = 172, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 183 A
+Dummy MMFF94 atom type for 14 HB3 HIS 183 
+SubMolecule resID = 183, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 183 A
+Dummy MMFF94 atom type for 17 HE2 HIS 183 
+SubMolecule resID = 183, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 184 A
+Dummy MMFF94 atom type for 14 HB3 HIS 184 
+SubMolecule resID = 184, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 184 A
+Dummy MMFF94 atom type for 17 HE2 HIS 184 
+SubMolecule resID = 184, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 204 A
+Dummy MMFF94 atom type for 14 HB3 HIS 204 
+SubMolecule resID = 204, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 204 A
+Dummy MMFF94 atom type for 17 HE2 HIS 204 
+SubMolecule resID = 204, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 286 A
+Dummy MMFF94 atom type for 14 HB3 HIS 286 
+SubMolecule resID = 286, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 18 HE2 HIS 286 A
+Dummy MMFF94 atom type for 18 HE2 HIS 286 
+SubMolecule resID = 286, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 349 A
+Dummy MMFF94 atom type for 14 HB3 HIS 349 
+SubMolecule resID = 349, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 349 A
+Dummy MMFF94 atom type for 17 HE2 HIS 349 
+SubMolecule resID = 349, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 33 B
+Dummy MMFF94 atom type for 14 HB3 HIS 33 
+SubMolecule resID = 33, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 33 B
+Dummy MMFF94 atom type for 17 HE2 HIS 33 
+SubMolecule resID = 33, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 38 B
+Dummy MMFF94 atom type for 14 HB3 HIS 38 
+SubMolecule resID = 38, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 38 B
+Dummy MMFF94 atom type for 17 HE2 HIS 38 
+SubMolecule resID = 38, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 44 B
+Dummy MMFF94 atom type for 14 HB3 HIS 44 
+SubMolecule resID = 44, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 44 B
+Dummy MMFF94 atom type for 17 HE2 HIS 44 
+SubMolecule resID = 44, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 62 B
+Dummy MMFF94 atom type for 14 HB3 HIS 62 
+SubMolecule resID = 62, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 62 B
+Dummy MMFF94 atom type for 17 HE2 HIS 62 
+SubMolecule resID = 62, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 73 B
+Dummy MMFF94 atom type for 14 HB3 HIS 73 
+SubMolecule resID = 73, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 145 B
+Dummy MMFF94 atom type for 14 HB3 HIS 145 
+SubMolecule resID = 145, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 146 B
+Dummy MMFF94 atom type for 14 HB3 HIS 146 
+SubMolecule resID = 146, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 172 B
+Dummy MMFF94 atom type for 14 HB3 HIS 172 
+SubMolecule resID = 172, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 172 B
+Dummy MMFF94 atom type for 17 HE2 HIS 172 
+SubMolecule resID = 172, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 183 B
+Dummy MMFF94 atom type for 14 HB3 HIS 183 
+SubMolecule resID = 183, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 183 B
+Dummy MMFF94 atom type for 17 HE2 HIS 183 
+SubMolecule resID = 183, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 184 B
+Dummy MMFF94 atom type for 14 HB3 HIS 184 
+SubMolecule resID = 184, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 184 B
+Dummy MMFF94 atom type for 17 HE2 HIS 184 
+SubMolecule resID = 184, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 204 B
+Dummy MMFF94 atom type for 14 HB3 HIS 204 
+SubMolecule resID = 204, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 204 B
+Dummy MMFF94 atom type for 17 HE2 HIS 204 
+SubMolecule resID = 204, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 286 B
+Dummy MMFF94 atom type for 14 HB3 HIS 286 
+SubMolecule resID = 286, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 18 HE2 HIS 286 B
+Dummy MMFF94 atom type for 18 HE2 HIS 286 
+SubMolecule resID = 286, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 349 B
+Dummy MMFF94 atom type for 14 HB3 HIS 349 
+SubMolecule resID = 349, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 349 B
+Dummy MMFF94 atom type for 17 HE2 HIS 349 
+SubMolecule resID = 349, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 33 C
+Dummy MMFF94 atom type for 14 HB3 HIS 33 
+SubMolecule resID = 33, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 33 C
+Dummy MMFF94 atom type for 17 HE2 HIS 33 
+SubMolecule resID = 33, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 38 C
+Dummy MMFF94 atom type for 14 HB3 HIS 38 
+SubMolecule resID = 38, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 38 C
+Dummy MMFF94 atom type for 17 HE2 HIS 38 
+SubMolecule resID = 38, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 44 C
+Dummy MMFF94 atom type for 14 HB3 HIS 44 
+SubMolecule resID = 44, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 44 C
+Dummy MMFF94 atom type for 17 HE2 HIS 44 
+SubMolecule resID = 44, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 62 C
+Dummy MMFF94 atom type for 14 HB3 HIS 62 
+SubMolecule resID = 62, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 62 C
+Dummy MMFF94 atom type for 17 HE2 HIS 62 
+SubMolecule resID = 62, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 73 C
+Dummy MMFF94 atom type for 14 HB3 HIS 73 
+SubMolecule resID = 73, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 145 C
+Dummy MMFF94 atom type for 14 HB3 HIS 145 
+SubMolecule resID = 145, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 146 C
+Dummy MMFF94 atom type for 14 HB3 HIS 146 
+SubMolecule resID = 146, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 172 C
+Dummy MMFF94 atom type for 14 HB3 HIS 172 
+SubMolecule resID = 172, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 172 C
+Dummy MMFF94 atom type for 17 HE2 HIS 172 
+SubMolecule resID = 172, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 183 C
+Dummy MMFF94 atom type for 14 HB3 HIS 183 
+SubMolecule resID = 183, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 183 C
+Dummy MMFF94 atom type for 17 HE2 HIS 183 
+SubMolecule resID = 183, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 184 C
+Dummy MMFF94 atom type for 14 HB3 HIS 184 
+SubMolecule resID = 184, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 184 C
+Dummy MMFF94 atom type for 17 HE2 HIS 184 
+SubMolecule resID = 184, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 204 C
+Dummy MMFF94 atom type for 14 HB3 HIS 204 
+SubMolecule resID = 204, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 204 C
+Dummy MMFF94 atom type for 17 HE2 HIS 204 
+SubMolecule resID = 204, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 286 C
+Dummy MMFF94 atom type for 14 HB3 HIS 286 
+SubMolecule resID = 286, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 18 HE2 HIS 286 C
+Dummy MMFF94 atom type for 18 HE2 HIS 286 
+SubMolecule resID = 286, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 349 C
+Dummy MMFF94 atom type for 14 HB3 HIS 349 
+SubMolecule resID = 349, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 349 C
+Dummy MMFF94 atom type for 17 HE2 HIS 349 
+SubMolecule resID = 349, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Amber standard resiude is DU or END (PEG), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (PEG), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (PG4), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (EDO), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (PEG), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (ZN), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (CA), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (KZF), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (EDO), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (PEG), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (PEG), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (PEG), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (PEG), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (EDO), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (ZN), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (CA), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (PG4), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (PEG), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (EDO), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (EDO), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (ZN), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (CA), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Finished PostProcessingForTopology!!
+GenerateProteinBondsByLibrary() called with p 
+BondBuilderByLibrary called : bondNum = 17422 
+GenerateProteinBondsForHetGroup_ByDistance() called with p 
+BondBuilder(HetGroup) called : BEFORE bondNum = 17663 
+BondBuilder(HetGroup) called : AFTER bondNum = 17740 
+SetAtomAdjacency BEGIN
+SetAtomAdjacency END
+Atom Adjacency(Bonded Info) for HetGroup 
+HetGroup name = PEG #atom = 17 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : C4  adj_degree(bonded) = 4 
+Atom : O4  adj_degree(bonded) = 2 
+Atom : HO4  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H42  adj_degree(bonded) = 1 
+Atom : H41  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = PEG #atom = 17 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : C4  adj_degree(bonded) = 4 
+Atom : O4  adj_degree(bonded) = 2 
+Atom : HO4  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H42  adj_degree(bonded) = 1 
+Atom : H41  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = PG4 #atom = 31 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C  adj_degree(bonded) = 4 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : C4  adj_degree(bonded) = 4 
+Atom : O3  adj_degree(bonded) = 2 
+Atom : C5  adj_degree(bonded) = 4 
+Atom : C6  adj_degree(bonded) = 4 
+Atom : O4  adj_degree(bonded) = 2 
+Atom : C7  adj_degree(bonded) = 4 
+Atom : C8  adj_degree(bonded) = 4 
+Atom : O5  adj_degree(bonded) = 2 
+Atom : HO5  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H82  adj_degree(bonded) = 1 
+Atom : H81  adj_degree(bonded) = 1 
+Atom : H72  adj_degree(bonded) = 1 
+Atom : H71  adj_degree(bonded) = 1 
+Atom : H62  adj_degree(bonded) = 1 
+Atom : H61  adj_degree(bonded) = 1 
+Atom : H52  adj_degree(bonded) = 1 
+Atom : H51  adj_degree(bonded) = 1 
+Atom : H42  adj_degree(bonded) = 1 
+Atom : H41  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = EDO #atom = 10 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : HO2  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = PEG #atom = 17 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : C4  adj_degree(bonded) = 4 
+Atom : O4  adj_degree(bonded) = 2 
+Atom : HO4  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H42  adj_degree(bonded) = 1 
+Atom : H41  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = ZN #atom = 1 
+Atom : ZN  adj_degree(bonded) = 1 
+------------------
+HetGroup name = CA #atom = 1 
+Atom : CA  adj_degree(bonded) = 0 ABNORMAL 0 degree !!
+------------------
+HetGroup name = KZF #atom = 13 
+Atom : C3'  adj_degree(bonded) = 2 
+Atom : C2'  adj_degree(bonded) = 2 
+Atom : C1'  adj_degree(bonded) = 3 
+Atom : C6'  adj_degree(bonded) = 2 
+Atom : N  adj_degree(bonded) = 2 
+Atom : C  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 2 
+Atom : S  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 1 
+Atom : O2  adj_degree(bonded) = 1 
+Atom : O3  adj_degree(bonded) = 1 
+Atom : C5'  adj_degree(bonded) = 2 
+Atom : C4'  adj_degree(bonded) = 2 
+------------------
+HetGroup name = EDO #atom = 10 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : HO2  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = PEG #atom = 17 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : C4  adj_degree(bonded) = 4 
+Atom : O4  adj_degree(bonded) = 2 
+Atom : HO4  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H42  adj_degree(bonded) = 1 
+Atom : H41  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = PEG #atom = 17 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : C4  adj_degree(bonded) = 4 
+Atom : O4  adj_degree(bonded) = 2 
+Atom : HO4  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H42  adj_degree(bonded) = 1 
+Atom : H41  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = PEG #atom = 17 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : C4  adj_degree(bonded) = 4 
+Atom : O4  adj_degree(bonded) = 2 
+Atom : HO4  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H42  adj_degree(bonded) = 1 
+Atom : H41  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = PEG #atom = 17 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : C4  adj_degree(bonded) = 4 
+Atom : O4  adj_degree(bonded) = 2 
+Atom : HO4  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H42  adj_degree(bonded) = 1 
+Atom : H41  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = EDO #atom = 10 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : HO2  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = ZN #atom = 1 
+Atom : ZN  adj_degree(bonded) = 1 
+------------------
+HetGroup name = CA #atom = 1 
+Atom : CA  adj_degree(bonded) = 0 ABNORMAL 0 degree !!
+------------------
+HetGroup name = PG4 #atom = 31 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C  adj_degree(bonded) = 4 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : C4  adj_degree(bonded) = 4 
+Atom : O3  adj_degree(bonded) = 2 
+Atom : C5  adj_degree(bonded) = 4 
+Atom : C6  adj_degree(bonded) = 4 
+Atom : O4  adj_degree(bonded) = 2 
+Atom : C7  adj_degree(bonded) = 4 
+Atom : C8  adj_degree(bonded) = 4 
+Atom : O5  adj_degree(bonded) = 2 
+Atom : HO5  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H82  adj_degree(bonded) = 1 
+Atom : H81  adj_degree(bonded) = 1 
+Atom : H72  adj_degree(bonded) = 1 
+Atom : H71  adj_degree(bonded) = 1 
+Atom : H62  adj_degree(bonded) = 1 
+Atom : H61  adj_degree(bonded) = 1 
+Atom : H52  adj_degree(bonded) = 1 
+Atom : H51  adj_degree(bonded) = 1 
+Atom : H42  adj_degree(bonded) = 1 
+Atom : H41  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = PEG #atom = 17 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : C4  adj_degree(bonded) = 4 
+Atom : O4  adj_degree(bonded) = 2 
+Atom : HO4  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H42  adj_degree(bonded) = 1 
+Atom : H41  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = EDO #atom = 10 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : HO2  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = EDO #atom = 10 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : HO2  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H22  adj_degree(bonded) = 1 
+Atom : H21  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = ZN #atom = 1 
+Atom : ZN  adj_degree(bonded) = 1 
+------------------
+HetGroup name = CA #atom = 1 
+Atom : CA  adj_degree(bonded) = 0 ABNORMAL 0 degree !!
+------------------
+GenerateProteinBondsForHetGroup_ByDistance() finished with p 

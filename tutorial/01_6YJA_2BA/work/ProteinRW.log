@@ -1,0 +1,131 @@
+BEGIN to Protein::readPDB(char *filename) = p_h.pdb
+PDB atom number = 4429 
+Protein atom container size = 4429
+Begin to PostProcessingForTopology!!
+#1 ResizeSubMoleculeList() !!
+#2 EmbodySubMolecule() !!
+#3 SetStdResidueForSubMolecule() !!
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = GOL
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = CA
+WARNING(*) at SetStdResidueForSubMolecule() Undefined AA Type. .... SubMolecule name = CL
+#4 NormalizeProteinAtomNames() !!
+#5 FindStdAtomIndexes() !!
+Dummy sybyl atom type for 14 HB3 HIS 26 A
+Dummy MMFF94 atom type for 14 HB3 HIS 26 
+SubMolecule resID = 26, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 35 A
+Dummy MMFF94 atom type for 14 HB3 HIS 35 
+SubMolecule resID = 35, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 35 A
+Dummy MMFF94 atom type for 17 HE2 HIS 35 
+SubMolecule resID = 35, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 58 A
+Dummy MMFF94 atom type for 14 HB3 HIS 58 
+SubMolecule resID = 58, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 58 A
+Dummy MMFF94 atom type for 17 HE2 HIS 58 
+SubMolecule resID = 58, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 98 A
+Dummy MMFF94 atom type for 14 HB3 HIS 98 
+SubMolecule resID = 98, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 98 A
+Dummy MMFF94 atom type for 17 HE2 HIS 98 
+SubMolecule resID = 98, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 141 A
+Dummy MMFF94 atom type for 14 HB3 HIS 141 
+SubMolecule resID = 141, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 26 B
+Dummy MMFF94 atom type for 14 HB3 HIS 26 
+SubMolecule resID = 26, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Dummy sybyl atom type for 14 HB3 HIS 35 B
+Dummy MMFF94 atom type for 14 HB3 HIS 35 
+SubMolecule resID = 35, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 35 B
+Dummy MMFF94 atom type for 17 HE2 HIS 35 
+SubMolecule resID = 35, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 58 B
+Dummy MMFF94 atom type for 14 HB3 HIS 58 
+SubMolecule resID = 58, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 58 B
+Dummy MMFF94 atom type for 17 HE2 HIS 58 
+SubMolecule resID = 58, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 98 B
+Dummy MMFF94 atom type for 14 HB3 HIS 98 
+SubMolecule resID = 98, resName = HID 
+#_____________________________________________
+Dummy sybyl atom type for 17 HE2 HIS 98 B
+Dummy MMFF94 atom type for 17 HE2 HIS 98 
+SubMolecule resID = 98, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 2
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 2
+Dummy sybyl atom type for 14 HB3 HIS 141 B
+Dummy MMFF94 atom type for 14 HB3 HIS 141 
+SubMolecule resID = 141, resName = HID 
+#_____________________________________________
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_SybylType = 1
+WARN at SubMolecule::FindStdAtomInfoByIndex(). undefNum_MMFF94Type = 1
+Amber standard resiude is DU or END (GOL), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (CA), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Amber standard resiude is DU or END (CL), undefNum_SybylType = 0, undefNum_MMFF94Type = 0
+Finished PostProcessingForTopology!!
+GenerateProteinBondsByLibrary() called with p 
+BondBuilderByLibrary called : bondNum = 4395 
+GenerateProteinBondsForHetGroup_ByDistance() called with p 
+BondBuilder(HetGroup) called : BEFORE bondNum = 4419 
+BondBuilder(HetGroup) called : AFTER bondNum = 4424 
+SetAtomAdjacency BEGIN
+SetAtomAdjacency END
+Atom Adjacency(Bonded Info) for HetGroup 
+HetGroup name = GOL #atom = 14 
+Atom : C  adj_degree(bonded) = 4 
+Atom : O  adj_degree(bonded) = 2 
+Atom : C2  adj_degree(bonded) = 4 
+Atom : O2  adj_degree(bonded) = 2 
+Atom : C3  adj_degree(bonded) = 4 
+Atom : O3  adj_degree(bonded) = 2 
+Atom : HO3  adj_degree(bonded) = 1 
+Atom : HO2  adj_degree(bonded) = 1 
+Atom : HO1  adj_degree(bonded) = 1 
+Atom : H32  adj_degree(bonded) = 1 
+Atom : H31  adj_degree(bonded) = 1 
+Atom : H2  adj_degree(bonded) = 1 
+Atom : H12  adj_degree(bonded) = 1 
+Atom : H11  adj_degree(bonded) = 1 
+------------------
+HetGroup name = CA #atom = 1 
+Atom : CA  adj_degree(bonded) = 0 ABNORMAL 0 degree !!
+------------------
+HetGroup name = CL #atom = 1 
+Atom : CL  adj_degree(bonded) = 0 ABNORMAL 0 degree !!
+------------------
+GenerateProteinBondsForHetGroup_ByDistance() finished with p 

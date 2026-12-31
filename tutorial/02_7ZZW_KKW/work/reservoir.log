@@ -1,0 +1,8 @@
+#LIGAND l_rdkit_1_single.mol2 atoms 52 heavy 29 torsions 3 rotatable_bonds 3
+#WATCH tetrahedral_centres 2 watched_bonds 1 (amide 1) pyramidal_nitrogens 2 symmetric_ends_skipped 0
+#FEATURES ring=1 amide=1 ninv=1 rel=1
+#FEATURE_COUNTS flex_ring_bonds 11 amide_bonds 1 pyramidal_nitrogens 2
+#LIGAND pdbqt against mol2: heavy-atom RMSD 0.0005 A after superposition
+#POOL confs.mol2 models 32 kept 32 dropped atom_count 0 atom_order 0 strain 0 stereo 0
+#STRAIN from MMFF94s computed in-process, lowest model energy 84.0482 kcal/mol, window 10.00
+#RESERVOIR reservoir.mol2 models 10 (docking ligand + 9 conformers), d_sel 0.7277 to 2.4854 A, nitrogen inversions 4, amide flips 3

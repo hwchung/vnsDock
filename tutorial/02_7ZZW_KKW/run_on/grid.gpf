@@ -1,0 +1,30 @@
+npts 60 60 60
+gridfld p.maps.fld
+spacing    0.375
+receptor_types NA C OA N H HD SA A ZN CA
+ligand_types H HD C A N NA OA SA CL 
+receptor p.pdbqt
+gridcenter   23.001  -18.614    0.341
+smooth 0.5
+hydrogen_atom_model 1
+map p.H.map
+map p.HD.map
+map p.C.map
+map p.A.map
+map p.N.map
+map p.NA.map
+map p.OA.map
+map p.SA.map
+map p.CL.map
+elecmap p.e.map
+dsolvmap p.d.map
+dielectric  -0.1465
+calc_desolvation 1
+carbon_vdw_radius_scale_ligand 1.000000
+carbon_vdw_radius_scale_receptor 1.000000
+lig_charge_model GASTEIGER
+rec_charge_model GASTEIGER
+free_energy_model ADT_4_1_UNBOUND_SAME_AS_BOUND
+use_flexible_sidechains 0
+flexible_sidechains_file flex.txt
+use_vina_potential 0

@@ -1,0 +1,49 @@
+kind	case	id	actor	measure	value	lo	hi	n	note
+complex	flexible	7SDD_4IP	-	set	pb				rule: 15+ rotatable bonds and top-1 right on all three seeds
+complex	flexible	7SDD_4IP	-	rotatable bonds	18				the reservoir earns a flexible ligand: 18 bonds, right on every seed, and the no-reservoir arm gets it on one seed in three
+complex	flexible	7SDD_4IP	-	heavy atoms	28				
+complex	flexible	7SDD_4IP	-	metal	-				
+complex	flexible	7SDD_4IP	-	cluster	149				leak flag 0
+complex	flexible	7SDD_4IP	P-VNS	top-1 within 2 A	1.0000			3	
+complex	flexible	7SDD_4IP	P-VNS	top-3 within 2 A	1.0000			3	
+complex	flexible	7SDD_4IP	P-VNS	top-5 within 2 A	1.0000			3	
+complex	flexible	7SDD_4IP	P-VNS	a pose under 2 A in the archive	1.0000			3	
+complex	flexible	7SDD_4IP	P-VNS	RMSD of the chosen pose	1.2499			3	
+complex	flexible	7SDD_4IP	P-VNS	best RMSD in the archive	0.6284			3	
+complex	flexible	7SDD_4IP	P-VNS	the AD4 ranking is within 2 A	1.0000			3	
+complex	flexible	7SDD_4IP	P-VNS	RMSD of the AD4 ranking	1.8851			3	
+complex	flexible	7SDD_4IP	P-VNS	best RMSD of a local minimum	0.5407			3	
+complex	flexible	7SDD_4IP	P-VNS	evaluations to the first minimum under 2 A	38020.0000			3	
+complex	flexible	7SDD_4IP	P-VNS	evaluations used	5129986.6667			3	
+complex	flexible	7SDD_4IP	P-VNS	CPU seconds	1701.9367			3	
+complex	flexible	7SDD_4IP	P-VNS-k0	top-1 within 2 A	0.3333			3	
+complex	flexible	7SDD_4IP	P-VNS-k0	top-3 within 2 A	0.6667			3	
+complex	flexible	7SDD_4IP	P-VNS-k0	top-5 within 2 A	1.0000			3	
+complex	flexible	7SDD_4IP	P-VNS-k0	a pose under 2 A in the archive	1.0000			3	
+complex	flexible	7SDD_4IP	P-VNS-k0	RMSD of the chosen pose	3.9394			3	
+complex	flexible	7SDD_4IP	P-VNS-k0	best RMSD in the archive	1.2249			3	
+complex	flexible	7SDD_4IP	vina	top-1 within 2 A	1.0000			1	
+complex	flexible	7SDD_4IP	vina	top-3 within 2 A	1.0000			1	
+complex	flexible	7SDD_4IP	vina	top-5 within 2 A	1.0000			1	
+complex	flexible	7SDD_4IP	vina	a pose under 2 A in the archive	1.0000			1	
+complex	flexible	7SDD_4IP	vina	best RMSD in the archive	1.3500			1	
+complex	flexible	7SDD_4IP	qvina21	top-1 within 2 A	1.0000			1	
+complex	flexible	7SDD_4IP	qvina21	top-3 within 2 A	1.0000			1	
+complex	flexible	7SDD_4IP	qvina21	top-5 within 2 A	1.0000			1	
+complex	flexible	7SDD_4IP	qvina21	a pose under 2 A in the archive	1.0000			1	
+complex	flexible	7SDD_4IP	qvina21	best RMSD in the archive	1.4200			1	
+complex	flexible	7SDD_4IP	psovina	top-1 within 2 A	0.6667			3	
+complex	flexible	7SDD_4IP	psovina	top-3 within 2 A	0.6667			3	
+complex	flexible	7SDD_4IP	psovina	top-5 within 2 A	0.6667			3	
+complex	flexible	7SDD_4IP	psovina	a pose under 2 A in the archive	0.6667			3	
+complex	flexible	7SDD_4IP	psovina	best RMSD in the archive	1.8110			3	
+complex	flexible	7SDD_4IP	autodock4	top-1 within 2 A	0.0000			1	
+complex	flexible	7SDD_4IP	autodock4	top-3 within 2 A	0.0000			1	
+complex	flexible	7SDD_4IP	autodock4	top-5 within 2 A	0.0000			1	
+complex	flexible	7SDD_4IP	autodock4	a pose under 2 A in the archive	1.0000			1	
+complex	flexible	7SDD_4IP	autodock4	best RMSD in the archive	1.7080			1	
+complex	flexible	7SDD_4IP	gnina	top-1 within 2 A	1.0000			1	
+complex	flexible	7SDD_4IP	gnina	top-3 within 2 A	1.0000			1	
+complex	flexible	7SDD_4IP	gnina	top-5 within 2 A	1.0000			1	
+complex	flexible	7SDD_4IP	gnina	a pose under 2 A in the archive	1.0000			1	
+complex	flexible	7SDD_4IP	gnina	best RMSD in the archive	1.6970			1	

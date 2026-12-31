@@ -1,0 +1,11 @@
+#TgtAt  Tgt  RefAt  Ref
+     3    C      1    C
+     4    O      2    O
+     1    C      3   C2
+     2    O      4   O2
+     7    H      5  HO2
+    10    H      6  HO1
+     5    H      7  H22
+     6    H      8  H21
+     8    H      9  H12
+     9    H     10  H11

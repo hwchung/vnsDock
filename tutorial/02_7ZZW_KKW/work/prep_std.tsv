@@ -1,0 +1,4 @@
+file	chain	res_seq	old_name	new_name	status	renamed	deleted	h_deleted	note
+p_nowat.pdb	A	608	NA		ion_deleted			0	element NA has no AutoDock 4 type
+p_nowat.pdb	B	609	NA		ion_deleted			0	element NA has no AutoDock 4 type
+p_nowat.pdb	C	607	NA		ion_deleted			0	element NA has no AutoDock 4 type

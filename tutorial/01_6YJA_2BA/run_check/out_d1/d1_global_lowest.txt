@@ -1,0 +1,4 @@
+#CluRank SubRankInClu Run BindingE CluRmsd RefRmsd Ntor Rmsd_wo_Sym Rmsd_Hun LigS HBP_SUM HBP_Pro HBP_Lig BondedE_diff
+#ad4_unbound_model = UNBOUND_SAME_AS_BOUND, unbound_internal_FE is equal to dem.intra
+#TorsionalFreeEnergy = 1.789800
+1, 1, 1, -10.266855, 0.000000, 12.658443, 6, 17.047415, 14.416108, 0.000000, 2.329564, 0.884235, 1.445329, 0.000000

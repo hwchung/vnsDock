@@ -1,0 +1,5 @@
+# case_reservoir.py: the pose each arm REPORTS at seed 1, recomputed from the frozen banks and checked against work/measures/<arm>.tsv
+# on = P-VNS (reservoir), off = P-VNS-k0 (reservoir off); k_gbest = the conformer that produced the global best, 0 being the single docking conformer
+id	seed	crystal_same	on_rmsd1	on_rmsd_min	on_total	on_in_bank	on_n2a	on_n_bank	on_k_gbest	on_n_conf_other	on_bank_hist	on_tab_rmsd1	on_agrees	off_rmsd1	off_rmsd_min	off_total	off_in_bank	off_n2a	off_n_bank	off_tab_rmsd1	off_agrees
+6YJA_2BA	1	1	1.8584	1.3950	-78.3845	1.0000	22	4484	1	5	0:983,1:1047,2:859,3:968,4:637,5:506	1.8584	1	4.9093	3.4004	-58.3465	0.0000	0	4013	4.9093	1
+7ZZW_KKW	1	1	1.5099	0.7017	-101.8487	1.0000	36	4769	3	9	0:564,1:441,2:568,3:410,4:450,5:557,6:527,7:539,8:393,9:551	1.5099	1	10.7669	1.6552	-62.5908	1.0000	5	4672	10.7669	1

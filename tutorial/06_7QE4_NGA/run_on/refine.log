@@ -1,0 +1,4 @@
+#10 trees (10 reservoir conformers, 0 skipped), 2442 poses, refining 100 of them, each in its own tree
+#assign: 10 of 10 trees carry poses, 10 carry refined poses
+#opt_fit of the 100 refined poses: median 0.00078933 A, max 0.00144576 A, 0 above 0.01 A
+#conf_idx: the assignment agrees with the run's record for 2442 of 2442 poses

@@ -1,0 +1,31 @@
+# the distances the MaxMin selection read: for every conformer as it was
+# picked (k, 0 = the docking ligand), the distance to every candidate still
+# in the pool. d = max(d(picked->cand), d(cand->picked)), symmetry corrected
+# when -sym 1, and d_sup the plain heavy-atom superposition RMSD of that
+# same pair. The two directions follow: fwd = picked->cand (the picked
+# conformer's internal geometry with the candidate's torsions), rev =
+# cand->picked. sup_rev is the number VnsTask::proposeConformer prints as
+# superposeRmsd when it brings that candidate onto a pose of the picked
+# conformer with [Vns] res_proposal_mode 1.
+k	pool_model	d	d_sup	d_fwd	sup_fwd	d_rev	sup_rev
+0	1	0.0808	0.0808	0.0711	0.0711	0.0808	0.0808
+0	2	0.0721	0.0721	0.0651	0.0651	0.0721	0.0721
+0	3	0.0751	0.0751	0.0643	0.0643	0.0751	0.0751
+0	4	0.0764	0.0764	0.0629	0.0629	0.0764	0.0764
+0	5	0.0696	0.0696	0.0668	0.0668	0.0696	0.0696
+0	6	0.0755	0.0755	0.0746	0.0746	0.0755	0.0755
+1	2	0.0388	0.0388	0.0388	0.0388	0.0354	0.0354
+1	3	0.0304	0.0304	0.0304	0.0304	0.0293	0.0293
+1	4	0.0332	0.0332	0.0332	0.0332	0.0294	0.0294
+1	5	0.0360	0.0360	0.0334	0.0334	0.0360	0.0360
+1	6	0.0133	0.0133	0.0133	0.0133	0.0131	0.0131
+2	3	0.0300	0.0300	0.0248	0.0248	0.0300	0.0300
+2	4	0.0135	0.0135	0.0135	0.0135	0.0135	0.0135
+2	5	0.0238	0.0238	0.0213	0.0213	0.0238	0.0238
+2	6	0.0332	0.0332	0.0296	0.0296	0.0332	0.0332
+3	4	0.0238	0.0238	0.0238	0.0238	0.0211	0.0211
+3	5	0.0136	0.0136	0.0136	0.0136	0.0133	0.0133
+3	6	0.0369	0.0369	0.0369	0.0369	0.0338	0.0338
+4	4	0.0309	0.0309	0.0309	0.0309	0.0275	0.0275
+4	6	0.0303	0.0303	0.0294	0.0294	0.0303	0.0303
+5	6	0.0364	0.0364	0.0345	0.0345	0.0364	0.0364
