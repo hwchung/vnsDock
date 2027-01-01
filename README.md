@@ -58,4 +58,4 @@ This tutorial is an internal companion to the manuscript. The public release of
 adds a licence or publishes anything.
 
 
-Start with [01_6YJA_2BA/TUTORIAL.md](https://github.com/vnsDock/tutorial/01_6YJA_2BA/TUTORIAL.md)
+Start with [01_6YJA_2BA/TUTORIAL.md](https://github.com/hwchung/vnsDock/blob/main/tutorial/01_6YJA_2BA/TUTORIAL.md)
