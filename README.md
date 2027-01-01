@@ -1,4 +1,8 @@
-# vnsDock tutorial: seven worked docking examples
+# vnsDock
+vnsDock: Variable Neighborhood Search for Protein-Ligand Docking with a 
+Ligand-Conformer Reservoir
+
+## vnsDock tutorial: seven worked docking examples
 
 The `program` directory includes four binary releases which can be downloaded and
 executed for four different systems: mac-intel, mac-m1-silicon, ubuntu-24.04.1, and centos-9.5.
@@ -58,4 +62,7 @@ This tutorial is an internal companion to the manuscript. The public release of
 adds a licence or publishes anything.
 
 
-Start with [01_6YJA_2BA/TUTORIAL.md](https://github.com/hwchung/vnsDock/blob/main/tutorial/01_6YJA_2BA/TUTORIAL.md)
+## Support
+For support, contact Hwan Won Chung (hwchung@kist.re.kr).
+
+
