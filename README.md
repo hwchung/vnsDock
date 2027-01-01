@@ -56,3 +56,6 @@ The six scripts, each with a long `--help`:
 This tutorial is an internal companion to the manuscript. The public release of
 `vnsDock` and its licensing are a separate, deferred piece of work; nothing here
 adds a licence or publishes anything.
+
+
+Start with [01_6YJA_2BA/TUTORIAL.md](https://github.com/vnsDock/tutorial/01_6YJA_2BA/TUTORIAL.md)
